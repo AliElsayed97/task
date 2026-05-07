@@ -17,9 +17,9 @@ class ScanScreen extends StatelessWidget {
       body: BlocConsumer<NfcCubit, NfcState>(
         listener: (context, state) {
           if (state is NfcScanSuccess) {
-            ScaffoldMessenger.of(
-              context,
-            ).showSnackBar(SnackBar(content: Text('Scanned: ${state.data}')));
+            // ScaffoldMessenger.of(
+            //   context,
+            // ).showSnackBar(SnackBar(content: Text('Scanned: ${state.data}')));
 
             Future.delayed(const Duration(seconds: 5), () {
               if (context.mounted) {
@@ -27,9 +27,9 @@ class ScanScreen extends StatelessWidget {
               }
             });
           } else if (state is NfcScanFailure) {
-            ScaffoldMessenger.of(context).showSnackBar(
-              SnackBar(content: Text(state.error), backgroundColor: Colors.red),
-            );
+            // ScaffoldMessenger.of(context).showSnackBar(
+            //   SnackBar(content: Text(state.error), backgroundColor: Colors.red),
+            // );
             Future.delayed(const Duration(seconds: 3), () {
               if (context.mounted) {
                 context.read<NfcCubit>().resetScanState();
