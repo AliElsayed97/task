@@ -1,5 +1,5 @@
-import '../../../core/date_helper.dart';
-import '../../../domain/entities/scan_log.dart';
+import '../../../../../core/date_helper.dart';
+import '../../domain/entities/scan_log.dart';
 
 class ScanLogModel {
   final String id;

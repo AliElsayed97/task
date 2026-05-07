@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../core/constants.dart';
+import '../../../../core/constants.dart';
 import '../models/scan_log_model.dart';
 
 abstract class NFCLocalDataSource {

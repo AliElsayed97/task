@@ -1,12 +1,12 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../domain/entities/scan_log.dart';
-import '../../../domain/usecases/clear_scan_history.dart';
-import '../../../domain/usecases/get_scan_history.dart';
-import '../../../domain/usecases/is_nfc_supported.dart';
-import '../../../domain/usecases/save_scan_log.dart';
-import '../../../domain/usecases/scan_nfc_tag.dart';
+import '../../domain/entities/scan_log.dart';
+import '../../domain/usecases/clear_scan_history.dart';
+import '../../domain/usecases/get_scan_history.dart';
+import '../../domain/usecases/is_nfc_supported.dart';
+import '../../domain/usecases/save_scan_log.dart';
+import '../../domain/usecases/scan_nfc_tag.dart';
 
 part 'nfc_state.dart';
 

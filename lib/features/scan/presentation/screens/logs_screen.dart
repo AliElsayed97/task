@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../core/date_helper.dart';
+import '../../../../../core/date_helper.dart';
 import '../cubit/nfc_cubit.dart';
 
 class LogsScreen extends StatefulWidget {

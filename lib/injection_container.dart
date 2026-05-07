@@ -1,15 +1,15 @@
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'data/datasources/nfc_local_datasource.dart';
-import 'data/repositories/nfc_repository_impl.dart';
-import 'domain/repositories/nfc_repository.dart';
-import 'domain/usecases/clear_scan_history.dart';
-import 'domain/usecases/get_scan_history.dart';
-import 'domain/usecases/is_nfc_supported.dart';
-import 'domain/usecases/save_scan_log.dart';
-import 'domain/usecases/scan_nfc_tag.dart';
-import 'presentation/cubit/nfc_cubit.dart';
+import 'features/scan/data/datasources/nfc_local_datasource.dart';
+import 'features/scan/data/repositories/nfc_repository_impl.dart';
+import 'features/scan/domain/repositories/nfc_repository.dart';
+import 'features/scan/domain/usecases/clear_scan_history.dart';
+import 'features/scan/domain/usecases/get_scan_history.dart';
+import 'features/scan/domain/usecases/is_nfc_supported.dart';
+import 'features/scan/domain/usecases/save_scan_log.dart';
+import 'features/scan/domain/usecases/scan_nfc_tag.dart';
+import 'features/scan/presentation/cubit/nfc_cubit.dart';
 
 final sl = GetIt.instance;
 

@@ -1,6 +1,6 @@
 import 'package:dartz/dartz.dart';
 
-import '../../core/failures.dart';
+import '../../../../core/failures.dart';
 import '../repositories/nfc_repository.dart';
 
 class IsNfcSupported {

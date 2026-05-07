@@ -3,8 +3,8 @@ import 'dart:async';
 import 'package:dartz/dartz.dart';
 import 'package:nfc_manager/nfc_manager.dart';
 
-import '../../core/constants.dart';
-import '../../core/failures.dart';
+import '../../../../core/constants.dart';
+import '../../../../core/failures.dart';
 import '../../domain/entities/scan_log.dart';
 import '../../domain/repositories/nfc_repository.dart';
 import '../datasources/nfc_local_datasource.dart';

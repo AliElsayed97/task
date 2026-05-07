@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'injection_container.dart' as di;
-import 'presentation/cubit/nfc_cubit.dart';
-import 'presentation/screens/logs_screen.dart';
-import 'presentation/screens/scan_screen.dart';
+import 'features/scan/presentation/cubit/nfc_cubit.dart';
+import 'features/scan/presentation/screens/logs_screen.dart';
+import 'features/scan/presentation/screens/scan_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
